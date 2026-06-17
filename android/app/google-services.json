@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "443812120752",
+    "firebase_url": "https://cineparty-fed74-default-rtdb.firebaseio.com",
+    "project_id": "cineparty-fed74",
+    "storage_bucket": "cineparty-fed74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443812120752:android:21cf884d0e9364622d9375",
+        "android_client_info": {
+          "package_name": "com.example.cineparty_as"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa4SUunzUnPv1zgQYotFWZNosn7m7bpmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
